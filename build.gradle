@@ -22,5 +22,5 @@ jar {
     manifest {
         attributes 'Main-Class': 'XXX.XXX'
     }
-    archiveFileName="CS2Lab-XXX.jar"
+    archiveFileName="CS2Lab-Recursion.jar"
 }

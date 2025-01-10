@@ -1,13 +1,10 @@
 # Template repository
 
-This is a template from which to create new CS2 assignment repositories. When you create one follow the following checklist:
-
-- [ ] Update the jar attribute in `build.gradle` to use the correct main file, and rename the jar output
-- [ ] Insert the correct jar file name in `run.bash`
+We'll be practicing recursion today!
 
 ## Code to Write
 
-Fill this in
+Fill in the methods provided in `Recursion.java`. No using any loops!
 
 ## Unit Testing
 
