@@ -20,7 +20,7 @@ test {
 
 jar {
     manifest {
-        attributes 'Main-Class': 'XXX.XXX'
+        attributes 'Main-Class': 'recursion.Recursion'
     }
     archiveFileName="CS2Lab-Recursion.jar"
 }
