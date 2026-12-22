@@ -9,7 +9,7 @@ public class Recursion
      *
      * @param n - the number of asterisks to be printed to standard output
      */
-    public static void printAsterisks(int in)
+    public static void printAsterisks(int n)
     {
         
     }
